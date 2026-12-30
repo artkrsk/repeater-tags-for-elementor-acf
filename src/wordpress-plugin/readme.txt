@@ -120,4 +120,13 @@ Taxonomy term and author archives work; the tag reads the repeater from the quer
 * improved: confirmed compatibility with WordPress 7.1.
 
 = 1.0.0 – July 12, 2026 =
-* added: seven dynamic tags (text, image, URL, gallery, number, color, date), row picker with "Last row" mode, nested fields one level deep (groups as paths, repeater-in-repeater with a second row picker, flexible content), options page, term and user contexts, Theme Builder support. With Elementor Pro: repeat mode for Loop Grid/Carousel (one card per row) and the row count display condition.
+* added: seven dynamic tags that show one value from a row of an ACF repeater.
+* added: tags for text, images, links, galleries, numbers, colors and dates.
+* added: a row picker with "Last row", which follows the list as it grows.
+* added: fields inside groups and nested repeaters, one level deep.
+* added: flexible content fields work like repeaters.
+* added: repeaters on options pages, taxonomy terms and users.
+* added: works with ACF Pro and with the free Secure Custom Fields.
+* added: Theme Builder templates show the rows of each post (Elementor Pro).
+* added: Loop Grid and Loop Carousel can show one card per row (Elementor Pro).
+* added: a display condition for the number of rows in a repeater (Elementor Pro).
