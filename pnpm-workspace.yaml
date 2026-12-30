@@ -3,6 +3,15 @@
 # the patched line is API-compatible.
 overrides:
   adm-zip: ^0.7.0
+  # archiver (the zip step) still asks for readdir-glob 3, which holds minimatch
+  # at 10. Goes once archiver takes readdir-glob 4.
+  readdir-glob@3>minimatch: ^11.0.8
+  # wp-env still asks for rimraf 5, whose glob 10 holds a second minimatch at 9.
+  # rimraf 6 only dropped old Node versions. Goes once wp-env takes rimraf 6.
+  '@wordpress/env>rimraf': ^6.1.5
+  # Playground pins express 4.22.2, which holds qs at 6.15. Stops applying once
+  # Playground moves on: express 4.22.3 already asks for qs 6.16.
+  express@4.22.2>qs: ^6.16.1
 
 allowBuilds:
   # sass pulls @parcel/watcher for its own CLI --watch, which this build never uses
